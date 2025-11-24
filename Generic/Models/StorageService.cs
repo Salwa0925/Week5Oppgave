@@ -35,43 +35,6 @@ public class ProductPriceHandler<T> where T : ICharacteristics
 
         };
         return totalPrice;
-    /* private List<T> ClothesPricesCollection;
-    private int amounts;
-
-    public StorageService(T obj)
-    {
-        prices = new List<T>() { obj };
-        amounts = new List<T>() { obj };
-    }
-    public StorageService()
-    {
-        prices = new List<T>();
-        amounts = new List<T>();
-    }
-
-
-    public void AddPrice(T Price)
-    {
-       if (Price == null)
-        {
-            throw new InvalidOperationException (($"{Price} can not be null"));
-        }
-        prices.Add(Price);
-    }
-
-    public void CountAmountOfItems(T amount)
-    {
-        if(amount == null)
-        {
-            throw new InvalidOperationException(($"{amount} can not be null"));
-        }
-        amounts.Add(amount);
-    }
-    
-    public T GetTotalPrice()
-    {
-    }
-   */
 
 
     }

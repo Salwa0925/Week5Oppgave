@@ -79,26 +79,7 @@ public class Program
         }
                 AnsiConsole.Write(table);
         
-        
-  /*  List<string> inStock = new List<string>();
-      foreach (string item in stringStorage.GetClothes())
-            {
-                foreach (var colorValue in Enum.GetValues(typeof(ClothesColors)))
-                    {
-                        foreach (var sizeValue in Enum.GetValues(typeof(ClothesSize)))
-                            {
-                                foreach ( var shapeValue in Enum.GetValues(typeof(ClothesShape)))
-                                    {
-                                            var itemDescription = $"{item} {colorValue} {sizeValue} {shapeValue}";
 
-                                            inStock.Add(itemDescription);
-
-                                        
-                                    }
-                            }
-                    }                           
-            }*/
-           // Console.WriteLine (inStock.Count);
             
 
 

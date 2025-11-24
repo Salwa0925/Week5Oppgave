@@ -88,17 +88,18 @@ public class UnitTest1
         Assert.Equal(clotheOne, characteristics.GetClothes().First());
     }
 
-    /*[Theory]
+    [Fact]
+    public void Test_UnidentifedItemsCanNotBEPriced()
     {
-
-    }*/
-    
-
-    
-    
-
-    
-
+        
+        // Arrange
+        var handler = new ProductPriceHandler<Characteristics>();
+        var characteristics = new Characteristics
+      { Color = ClothesColors.Blue };
+        // Act + Assert
+        Assert.Throws<ArgumentException>(() =>
+        handler.CalculatePriceForProduct(characteristics, "unknown-item"));
+    }
     
 
 }
