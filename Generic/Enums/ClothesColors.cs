@@ -1,6 +1,6 @@
 using System;
 
-namespace Generic.Enums;
+namespace Week5Oppgave.Generic.Enums;
 
 public enum ClothesColors
 {

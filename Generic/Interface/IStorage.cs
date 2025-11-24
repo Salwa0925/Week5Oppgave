@@ -1,7 +1,7 @@
 using System;
 using System.IO.Compression;
 using System.Collections.Generic;
-namespace Week5Oppgave.Generic;
+namespace Week5Oppgave.Generic.Interface;
 
 
 
